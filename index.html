@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RAZUAN MAHUD MAHIM — Portfolio</title>
+  <meta name="description" content="Personal portfolio website of RAZUAN MAHUD MAHIM.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="RAZUAN MAHUD MAHIM home">
+        <span class="brand-mark" aria-hidden="true">RM</span>
+        <span class="brand-name">RAZUAN MAHUD MAHIM</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="#home">Home</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#education">Education</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          id="theme-toggle"
+          class="icon-btn"
+          aria-label="Toggle color theme"
+          aria-pressed="false"
+          title="Switch light/dark theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          id="menu-toggle"
+          class="icon-btn mobile-only"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a class="nav-link" href="#home">Home</a>
+      <a class="nav-link" href="#about">About</a>
+      <a class="nav-link" href="#skills">Skills</a>
+      <a class="nav-link" href="#projects">Projects</a>
+      <a class="nav-link" href="#education">Education</a>
+      <a class="nav-link" href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. Home Section -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <h1 class="hero-title">
+            <span class="accent-text">RAZUAN MAHUD MAHIM</span>
+          </h1>
+          <p class="hero-subtitle">
+            I am a dedicated web developer focused on building responsive, user-friendly websites
+            and web applications using HTML, CSS, and JavaScript.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#projects">View Projects</a>
+            <a class="btn btn-ghost" href="#contact">Contact Me</a>
+          </div>
+        </div>
+
+        <aside class="hero-card reveal" aria-label="Profile picture">
+          <div class="profile-portrait">
+            <img
+              class="avatar-large"
+              src="assets/avatar.svg"
+              alt="Profile picture of RAZUAN MAHUD MAHIM"
+              width="144"
+              height="144"
+            >
+            <div>
+              <p class="profile-name">RAZUAN MAHUD MAHIM</p>
+              <p class="profile-role">Web Developer</p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. About Me Section -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">01 / About Me</p>
+          <h2>About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              Hello! I'm <strong>RAZUAN MAHUD MAHIM</strong>, a passionate learner and aspiring web
+              developer. I enjoy designing clean layouts and writing structured HTML, CSS, and
+              JavaScript to bring ideas to life on the web.
+            </p>
+          </div>
+
+          <div class="pillars-grid reveal">
+            <article class="pillar-card">
+              <h3>Educational Background</h3>
+              <p>
+                Completed SSC from Gafargaon Islamia GOV. High School (2017–2023), HSC from SSNIS
+                (2023–2025), and currently studying at ELARNING&amp;EARNING (2026–present).
+              </p>
+            </article>
+            <article class="pillar-card">
+              <h3>Career Goals</h3>
+              <p>
+                To become a skilled full-stack web developer and build reliable, modern web
+                solutions for real-world clients and teams.
+              </p>
+            </article>
+            <article class="pillar-card">
+              <h3>Interests</h3>
+              <p>
+                Web design, responsive frontend development, problem solving, and continuously
+                learning modern web technologies.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">02 / Skills</p>
+          <h2>Technical Skills</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-group reveal">
+            <h3>Frontend Development</h3>
+            <div class="skill-bars">
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-name">HTML5</span>
+                  <span class="skill-percent mono">95%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-label="HTML5 proficiency" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-fill" style="--level: 95%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-name">CSS3 &amp; Responsive Design</span>
+                  <span class="skill-percent mono">90%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-label="CSS3 and Responsive Design proficiency" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-fill" style="--level: 90%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-name">JavaScript</span>
+                  <span class="skill-percent mono">85%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-label="JavaScript proficiency" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-fill" style="--level: 85%;"></div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="skill-group reveal">
+            <h3>UI &amp; Web Engineering</h3>
+            <div class="skill-bars">
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-name">Flexbox &amp; CSS Grid</span>
+                  <span class="skill-percent mono">88%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-label="Flexbox and CSS Grid proficiency" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-fill" style="--level: 88%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-name">DOM Manipulation</span>
+                  <span class="skill-percent mono">82%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-label="DOM Manipulation proficiency" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-fill" style="--level: 82%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-name">UI Layout &amp; Wireframing</span>
+                  <span class="skill-percent mono">80%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-label="UI Layout and Wireframing proficiency" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-fill" style="--level: 80%;"></div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="skill-group reveal">
+            <h3>Tools &amp; Workflow</h3>
+            <div class="skill-bars">
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-name">VS Code</span>
+                  <span class="skill-percent mono">92%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-label="VS Code proficiency" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-fill" style="--level: 92%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-name">Git &amp; GitHub</span>
+                  <span class="skill-percent mono">85%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-label="Git and GitHub proficiency" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-fill" style="--level: 85%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-header">
+                  <span class="skill-name">Browser DevTools</span>
+                  <span class="skill-percent mono">84%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-label="Browser DevTools proficiency" aria-valuenow="84" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-fill" style="--level: 84%;"></div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Projects Section -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">03 / Projects</p>
+          <h2>Projects</h2>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-media">
+              <img src="assets/project-1.svg" alt="Analytics Dashboard UI preview" loading="lazy">
+            </div>
+            <div class="project-body">
+              <h3>Analytics Dashboard UI</h3>
+              <p>Responsive web dashboard layout built with semantic HTML, CSS Grid, and interactive JavaScript components.</p>
+              <div class="project-actions">
+                <a class="text-link" href="https://github.com/freelancing1138-mahim" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-media">
+              <img src="assets/project-2.svg" alt="Modern Landing Page & UI Kit preview" loading="lazy">
+            </div>
+            <div class="project-body">
+              <h3>Modern Landing Page &amp; UI Kit</h3>
+              <p>Clean multi-section landing page template featuring responsive cards, theme toggling, and accessible forms.</p>
+              <div class="project-actions">
+                <a class="text-link" href="https://github.com/freelancing1138-mahim" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-media">
+              <img src="assets/project-3.svg" alt="Task & Workflow Tracker preview" loading="lazy">
+            </div>
+            <div class="project-body">
+              <h3>Task &amp; Workflow Tracker</h3>
+              <p>Lightweight browser-based task manager built with JavaScript DOM manipulation and responsive styling.</p>
+              <div class="project-actions">
+                <a class="text-link" href="https://github.com/freelancing1138-mahim" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Education Section -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">04 / Education</p>
+          <h2>Education</h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <span class="timeline-period mono">2026 — Present</span>
+            <div class="timeline-content">
+              <h3>ELARNING&amp;EARNING</h3>
+              <p>Currently pursuing skill development and web development training.</p>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <span class="timeline-period mono">2023 — 2025</span>
+            <div class="timeline-content">
+              <h3>HSC — SSNIS</h3>
+              <p>Higher Secondary Certificate.</p>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <span class="timeline-period mono">2017 — 2023</span>
+            <div class="timeline-content">
+              <h3>SSC — Gafargaon Islamia GOV. High School</h3>
+              <p>Secondary School Certificate.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 6. Contact Section -->
+    <section id="contact" class="section section-alt">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <p class="eyebrow">05 / Contact</p>
+          <h2>Contact</h2>
+          <p class="contact-lead">
+            Feel free to reach out by email or connect through GitHub and LinkedIn.
+          </p>
+
+          <div class="copy-box">
+            <a class="mono email-link" id="email-text" href="mailto:mahim208698@gmail.com">mahim208698@gmail.com</a>
+            <button type="button" id="copy-email-btn" class="btn btn-sm btn-ghost">Copy Email</button>
+          </div>
+
+          <div class="social-links">
+            <a class="social-pill" href="https://github.com/freelancing1138-mahim" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a class="social-pill" href="https://github.com/freelancing1138-mahim" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          </div>
+        </div>
+
+        <form id="contact-form" class="contact-form reveal" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Write your message..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="current-year">2026</span> RAZUAN MAHUD MAHIM.</p>
+      <a class="text-link" href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
